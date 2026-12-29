@@ -1,0 +1,118 @@
+{
+  "Blend": {
+    "meshes": 307,
+    "bounds": [
+      47.342,
+      47.845,
+      14.576
+    ],
+    "raw_tri": 244532,
+    "imgs": 27,
+    "missing": [],
+    "packed": 27,
+    "no_uv": 0
+  },
+  "GLB0": {
+    "meshes": 15,
+    "bounds": [
+      47.342,
+      47.845,
+      14.576
+    ],
+    "raw_tri": 268364,
+    "imgs": 24,
+    "missing": [],
+    "packed": 24,
+    "no_uv": 0,
+    "gltf_validator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "info": {
+        "UNUSED_MESH_TANGENT": 49,
+        "UNUSED_OBJECT": 49
+      }
+    },
+    "checks_before_export": {
+      "triangles": 268364,
+      "vertices": 170914,
+      "objects": 15,
+      "slots": 97,
+      "zero_area": 0,
+      "zero_uv": 0
+    }
+  },
+  "GLB1": {
+    "meshes": 15,
+    "bounds": [
+      47.28,
+      47.814,
+      14.576
+    ],
+    "raw_tri": 150024,
+    "imgs": 24,
+    "missing": [],
+    "packed": 24,
+    "no_uv": 0,
+    "gltf_validator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "info": {
+        "UNUSED_MESH_TANGENT": 41,
+        "UNUSED_OBJECT": 41
+      }
+    },
+    "checks_before_export": {
+      "triangles": 150024,
+      "vertices": 96294,
+      "objects": 15,
+      "slots": 88,
+      "zero_area": 0,
+      "zero_uv": 0
+    }
+  },
+  "GLB2": {
+    "meshes": 14,
+    "bounds": [
+      47.28,
+      47.814,
+      14.467
+    ],
+    "raw_tri": 82348,
+    "imgs": 24,
+    "missing": [],
+    "packed": 24,
+    "no_uv": 0,
+    "gltf_validator": {
+      "version": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "info": {
+        "UNUSED_MESH_TANGENT": 27,
+        "UNUSED_OBJECT": 27
+      }
+    },
+    "checks_before_export": {
+      "triangles": 82348,
+      "vertices": 52884,
+      "objects": 14,
+      "slots": 67,
+      "zero_area": 0,
+      "zero_uv": 0
+    }
+  },
+  "FBX": {
+    "meshes": 307,
+    "bounds": [
+      47.342,
+      47.845,
+      14.576
+    ],
+    "raw_tri": 268364,
+    "imgs": 24,
+    "missing": [],
+    "packed": 24,
+    "no_uv": 0
+  }
+}

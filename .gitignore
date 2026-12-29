@@ -1,0 +1,8 @@
+Release/
+node_modules/
+dist/
+work/__pycache__/
+work/*.json
+work/*.fbx
+work/*.png
+*.blend1
