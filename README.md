@@ -26,8 +26,8 @@
 
 | 文件 | 三角面数 | 网格对象 | 贴图上限 |
 | --- | ---: | ---: | ---: |
-| Hean_Detail.fbx | 268,364 | 307 | 2048 |
-| Hean_LOD0.glb | 268,364 | 15 | 2048 |
+| Hean_Detail.fbx | 264,876 | 307 | 2048 |
+| Hean_LOD0.glb | 264,876 | 15 | 2048 |
 | Hean_LOD1.glb | 150,024 | 15 | 1024 |
 | Hean_LOD2.glb | 82,348 | 14 | 512 |
 
@@ -48,3 +48,22 @@ The table above lists exchange geometry after modifiers. The detailed exterior s
 The eight architectural map sets use sRGB base color, linear roughness and tangent-space OpenGL normals. Turf is a ninth, display-only set. Other accent materials use shader values. UV0 uses intentional overlap and repetition. No lightmap UV, collision, navigation, engine project, rig or furnished household interiors are supplied. This asset is designed for static architectural visualization and has open surfaces.
 
 OpenAI Codex assisted with Blender Python scripting, mesh generation, original lettering, procedural texture creation, vegetation and lighting. Renders were produced in Blender Cycles. No third-party scans, game assets or map textures were incorporated.
+
+## 复现与预览
+
+网页预览采用 LOD1 和 Meshopt 压缩几何、WebP 纹理，支持切换五个机位、揭瓦、开合门、线框、暮色和旋转。网页光照与 Blender 渲染不同。网页引用的 Three.js 和 Meshoptimizer 许可见 [Three.js](public/THREE-LICENSE.txt) 和 [Meshoptimizer](public/MESHOPT-LICENSE.txt)。
+
+使用 Node.js 20.20 或更高版本，在仓库根目录执行 `npm ci` 和 `npm run dev`。执行 `npm run build` 生成静态站。网页预览模型已经随仓库提供。
+
+如需重新生成模型，请在新的工作副本内运行以下命令。使用 Blender 5.3、Python 3、NumPy 和 Pillow，确保可以从命令行调用 Blender。生成物会写入 Release 目录，同名文件将被替换。
+
+```sh
+python -c "from pathlib import Path; [Path('Release',d).mkdir(parents=True,exist_ok=True) for d in ['Textures','Models','Gallery']]"
+python work/surfaces.py
+blender -b -P work/publish.py -- save
+blender -b -P work/ship.py -- 0
+blender -b -P work/ship.py -- 1
+blender -b -P work/ship.py -- 2
+blender -b -P work/roundtrip.py
+node work/pack-web.mjs
+```

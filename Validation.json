@@ -19,25 +19,16 @@
       47.845,
       14.576
     ],
-    "raw_tri": 268364,
+    "raw_tri": 264876,
     "imgs": 24,
     "missing": [],
     "packed": 24,
     "no_uv": 0,
-    "gltf_validator": {
-      "version": "2.0.0-dev.3.10",
-      "errors": 0,
-      "warnings": 0,
-      "info": {
-        "UNUSED_MESH_TANGENT": 49,
-        "UNUSED_OBJECT": 49
-      }
-    },
     "checks_before_export": {
-      "triangles": 268364,
-      "vertices": 170914,
+      "triangles": 264876,
+      "vertices": 169170,
       "objects": 15,
-      "slots": 97,
+      "slots": 95,
       "zero_area": 0,
       "zero_uv": 0
     }
@@ -54,20 +45,11 @@
     "missing": [],
     "packed": 24,
     "no_uv": 0,
-    "gltf_validator": {
-      "version": "2.0.0-dev.3.10",
-      "errors": 0,
-      "warnings": 0,
-      "info": {
-        "UNUSED_MESH_TANGENT": 41,
-        "UNUSED_OBJECT": 41
-      }
-    },
     "checks_before_export": {
       "triangles": 150024,
       "vertices": 96294,
       "objects": 15,
-      "slots": 88,
+      "slots": 87,
       "zero_area": 0,
       "zero_uv": 0
     }
@@ -84,20 +66,11 @@
     "missing": [],
     "packed": 24,
     "no_uv": 0,
-    "gltf_validator": {
-      "version": "2.0.0-dev.3.10",
-      "errors": 0,
-      "warnings": 0,
-      "info": {
-        "UNUSED_MESH_TANGENT": 27,
-        "UNUSED_OBJECT": 27
-      }
-    },
     "checks_before_export": {
       "triangles": 82348,
       "vertices": 52884,
       "objects": 14,
-      "slots": 67,
+      "slots": 66,
       "zero_area": 0,
       "zero_uv": 0
     }
@@ -109,7 +82,7 @@
       47.845,
       14.576
     ],
-    "raw_tri": 268364,
+    "raw_tri": 264876,
     "imgs": 24,
     "missing": [],
     "packed": 24,

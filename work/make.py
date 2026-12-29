@@ -473,11 +473,13 @@ def gate():
         rod('Ash',pt(u,0),pt(u,0)+V((0,-.109,-.015)),.083,9)
     for v in (-1,1):
         lantern((v*2.443,-23.515,3.693),1.59)
+    # Finish both stationary lanterns before opening a hinge mesh.
+    for v in (-1,1):
         # leaves open into passage; hinge as local pivot
         init('09 | South gate',f'Door / {v:+d}',(v*1.268,-21.99,.134),.01)
-        for j in range(6):block('Cedar',(v*1.268,-21.881+.218*j,1.551),(.149,.215,2.812))
+        for j in range(6):block('Cedar',(v*1.268,-21.885+.210*j,1.551),(.149,.207,2.812))
         for j in [0,1,2]:
-            block('Walnut',(v*1.177,-21.337,.469+1.079*j),(.083,1.309,.148))
+            block('Walnut',(v*1.177,-21.361,.469+1.079*j),(.083,1.258,.148))
             for t in range(4):rod('Brass',(v*1.16,-21.824+t*.314,.469+1.079*j),(v*1.108,-21.824+t*.314,.469+1.079*j),.043,8)
     init('09 | South gate','Gilded names')
     plaque('禾安樓',-22.691,4.056,.701)

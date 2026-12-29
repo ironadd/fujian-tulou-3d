@@ -1,0 +1,24 @@
+{
+  "name": "fujian-tulou-3d",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test",
+    "build": "npm test && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "meshoptimizer": "0.25.0",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "sharp": "0.35.6",
+    "vite": "6.4.1"
+  }
+}

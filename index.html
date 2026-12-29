@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>禾安楼 · 福建圆形土楼 3D</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: #e1ded5;
+      color: #30241c;
+      font-family: 'Microsoft YaHei', sans-serif;
+    }
+    canvas {
+      display: block;
+      touch-action: none;
+    }
+    header {
+      position: fixed;
+      top: 27px;
+      left: 3.3vw;
+      pointer-events: none;
+    }
+    h1 {
+      font:
+        700 33px SimSun,
+        serif;
+      letter-spacing: 0.2em;
+      margin: 0 0 7px;
+    }
+    small {
+      letter-spacing: 0.175em;
+      font: 12px/1.6 'Segoe UI';
+      letter-spacing: 2px;
+    }
+    nav,
+    aside {
+      position: fixed;
+      display: flex;
+      padding: 5px;
+      background: rgba(250, 247, 240, 0.95);
+      border: 1px solid #fff8;
+      border-radius: 40px;
+      box-shadow: 0 4px 24px #281e1714;
+    }
+    nav {
+      bottom: 52px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    aside {
+      right: 3vw;
+      top: 26px;
+    }
+    button {
+      font: 14px 'Microsoft YaHei';
+      padding: 10px 20px;
+      border: 0;
+      border-radius: 40px;
+      cursor: pointer;
+      background: none;
+      white-space: nowrap;
+      color: #30241c;
+    }
+    button:hover {
+      background: #ece5d9;
+    }
+    button.on {
+      color: #fff9ec;
+      background: #954433;
+    }
+    footer,
+    #loading {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 12px;
+      white-space: nowrap;
+      color: #5c574f;
+      letter-spacing: 1px;
+      text-shadow: 0 1px 2px #eee;
+    }
+    #loading {
+      bottom: 48%;
+      background: #faf4ea;
+      padding: 15px 28px;
+      border-radius: 48px;
+    }
+    .closeup header,
+    .closeup footer {
+      color: #fff7ec;
+      text-shadow:
+        0 1px 4px #311d0f,
+        0 0 12px #291609,
+        0 0 24px #261709;
+    }
+    .closeup header {
+      background: linear-gradient(120deg, #301e12b0, transparent);
+      padding: 26px 80px 44px 3.3vw;
+      left: 0;
+      top: 0;
+    }
+    .closeup footer {
+      background: #291a10bb;
+      border-radius: 16px;
+      padding: 3px 12px;
+      bottom: 14px;
+    }
+    @media (max-width: 650px) {
+      button {
+        font-size: 13px;
+        padding: 9px 13px;
+      }
+      h1 {
+        font-size: 25px;
+      }
+      small {
+        letter-spacing: 1px;
+        font-size: 10px;
+      }
+      header {
+        left: 4vw;
+      }
+      aside button {
+        padding: 8px 9px;
+      }
+      footer {
+        font-size: 10px;
+      }
+    }
+    .dusk header,
+    .dusk footer {
+      color: #fff4da;
+      text-shadow: 0 1px 4px #251f24;
+    }
+    a {
+      color: inherit;
+    }
+    button:focus-visible {
+      outline: 2px solid #8a4738;
+    }
+    @media (max-width: 740px) {
+      header,
+      .closeup header {
+        top: 0;
+        left: 0;
+        padding: 14px;
+      }
+      header small {
+        display: none;
+      }
+      aside {
+        top: 60px;
+        right: auto;
+        left: 12px;
+      }
+      nav {
+        bottom: 58px;
+      }
+      aside button,
+      nav button {
+        padding: 9px clamp(7px, 2.8vw, 14px);
+      }
+      footer {
+        letter-spacing: 0;
+      }
+    }
+  </style>
+  <body>
+    <canvas aria-label="土楼三维预览"></canvas>
+    <header>
+      <h1>禾安楼</h1>
+      <small>FUJIAN TULOU · 四层三十六开间</small>
+    </header>
+    <aside>
+      <button id="dusk">暮色</button><button id="door">合门</button><button id="roof">揭瓦</button
+      ><button id="wire">线框</button><button id="rotate">旋转</button>
+    </aside>
+    <nav>
+      <button>全景</button><button>正门</button><button>内院</button><button>回廊</button
+      ><button>俯视</button>
+    </nav>
+    <footer>
+      拖动旋转 · 双指缩放　<a href="https://github.com/ironadd/fujian-tulou-3d/releases/tag/v1.0.0"
+        >下载完整模型 ↗</a
+      >
+    </footer>
+    <div id="loading" role="status">正在载入土楼模型…</div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
