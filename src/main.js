@@ -1,3 +1,4 @@
+import { restoreHinges, positionDoors } from './hinges.js';
 import * as T from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
@@ -101,27 +102,16 @@ async function load() {
     if (e.total)
       loading.textContent = '正在载入禾安楼 · ' + Math.round((e.loaded * 100) / e.total) + '%';
   });
-  const doors = [],
-    roofs = [],
-    leaves = [];
+  const roofs = [];
   model.traverse((o) => {
     if (o.name.includes('Great_roof')) roofs.push(o);
-    if (o.name.startsWith('Door')) leaves.push(o);
     if (!o.isMesh) return;
     o.castShadow = true;
     o.receiveShadow = true;
     mats.add(o.material);
     if (o.material.map) o.material.map.anisotropy = 4;
   });
-  // Meshopt quantization recenters the mesh. Restore the original hinge
-  // as a parent, keeping the compressed mesh transform intact.
-  for (const leaf of leaves) {
-    const pivot = new T.Group();
-    pivot.position.set(Math.sign(leaf.position.x) * 1.268, 0.134, 21.99);
-    model.add(pivot);
-    pivot.attach(leaf);
-    doors.push(pivot);
-  }
+  const doors = restoreHinges(model);
   scene.add(model);
   toggle('roof', (on) => roofs.forEach((o) => (o.visible = !on)));
   toggle('wire', (on) => mats.forEach((m) => (m.wireframe = on)));
@@ -158,7 +148,7 @@ async function load() {
     function step(now) {
       const t = Math.min(1, (now - time) / 720);
       angle = T.MathUtils.lerp(start, end, t * t * (3 - 2 * t));
-      for (const o of doors) o.rotation.y = angle * Math.sign(o.position.x);
+      positionDoors(doors, angle);
       renderer.shadowMap.needsUpdate = true;
       draw();
       if (t < 1) motion = requestAnimationFrame(step);
