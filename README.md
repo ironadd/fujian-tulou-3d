@@ -1,9 +1,15 @@
 # 禾安楼  /  He’an Lou
+
 ## 福建圆形土楼建筑场景 · 1.0
 
-[在线查看模型](https://ironadd.github.io/fujian-tulou-3d/) · [下载 Blender、FBX、三级 GLB、贴图与渲染图](https://github.com/ironadd/fujian-tulou-3d/releases/tag/v1.0.0) · [MIT 许可证](LICENSE)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/fujian-tulou-3d/)**　·　[模型下载 · Blender + FBX + GLB](https://github.com/ironadd/fujian-tulou-3d/releases/tag/v1.0.0)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![禾安楼鸟瞰](Gallery/Day_01_Hean.png)
+围绕祖堂和石井建起四层圆楼，提供 Blender、FBX、三级 GLB 和贴图。<br>
+Orbit a four-storey circular tulou and look into the courtyard at its ancestral hall and well. The model pack includes editable Blender geometry, FBX, three GLB levels of detail, textures and renders.
+
+[![禾安楼鸟瞰](Gallery/Day_01_Hean.png)](https://ironadd.github.io/fujian-tulou-3d/)
+
+[MIT 许可证](LICENSE)
 
 | 白天的院落 | 傍晚的院落 |
 | --- | --- |
@@ -67,3 +73,21 @@ blender -b -P work/ship.py -- 2
 blender -b -P work/roundtrip.py
 node work/pack-web.mjs
 ```
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/pingyao-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/pingyao.webp" alt="平遥古城 · Ancient City of Pingyao"><br><strong>平遥古城</strong><br><sub>Ancient City of Pingyao</sub></a><br><a href="https://github.com/ironadd/pingyao-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/gugong-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/gugong.webp" alt="故宫 · The Forbidden City"><br><strong>故宫</strong><br><sub>The Forbidden City</sub></a><br><a href="https://github.com/ironadd/gugong-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/beiyue-hengshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/beiyue-hengshan.webp" alt="北岳恒山 · Mount Heng, Shanxi"><br><strong>北岳恒山</strong><br><sub>Mount Heng, Shanxi</sub></a><br><a href="https://github.com/ironadd/beiyue-hengshan-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
